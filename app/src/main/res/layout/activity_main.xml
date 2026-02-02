@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mobile_bg"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="343dp"
+        android:layout_height="417dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.3">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <CheckBox
+                android:id="@+id/checkBox2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/m2"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="126dp"
+                tools:layout_editor_absoluteY="19dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m1"
+                tools:layout_editor_absoluteX="18dp"
+                tools:layout_editor_absoluteY="13dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m3"
+                tools:layout_editor_absoluteX="223dp"
+                tools:layout_editor_absoluteY="19dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m4"
+                tools:layout_editor_absoluteX="16dp"
+                tools:layout_editor_absoluteY="31dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m5"
+                tools:layout_editor_absoluteX="116dp"
+                tools:layout_editor_absoluteY="34dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m6"
+                tools:layout_editor_absoluteX="224dp"
+                tools:layout_editor_absoluteY="31dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m7"
+                tools:layout_editor_absoluteX="19dp"
+                tools:layout_editor_absoluteY="40dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:text="@string/m8"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="230dp"
+                tools:layout_editor_absoluteY="33dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:text="@string/m9"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="36dp"
+                tools:layout_editor_absoluteY="33dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/Playwrite"
+                android:text="@string/m10"
+                android:textColor="@color/yellow"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="163dp"
+                tools:layout_editor_absoluteY="20dp" />
+
+            <CheckBox
+                android:id="@+id/checkBox11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yellow"
+                android:fontFamily="@font/Playwrite"
+                android:textStyle="bold"
+                android:text="@string/m11"
+                tools:layout_editor_absoluteX="240dp"
+                tools:layout_editor_absoluteY="33dp" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/transparenet"
+        android:fontFamily="@font/Outfit"
+        android:text="@string/m12"
+        android:textColor="#141414"
+        android:textSize="20sp"
+
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.35"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_constraintVertical_bias="0.8"
+        app:strokeColor="@color/pinkk"
+        app:strokeWidth="2dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/m14"
+        android:textColor="@color/pink"
+        android:textSize="30sp"
+        android:fontFamily="@font/Outfit"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.841"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.931" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/m13"
+        android:textSize="20sp"
+        android:backgroundTint="@color/pinkk"
+        android:fontFamily="@font/Outfit"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.8" />
+
+
+    <TextClock
+        android:id="@+id/textClock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:format12Hour="hh:mm a"
+        android:format24Hour="HH:mm:ss"
+        android:textColor="@color/pink"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:fontFamily="@font/Bitcount"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.069"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.05" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
