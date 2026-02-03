@@ -152,10 +152,10 @@
         android:id="@+id/button"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:backgroundTint="@color/transparenet"
+        android:backgroundTint="@color/pinkk"
         android:fontFamily="@font/Outfit"
         android:text="@string/m12"
-        android:textColor="#141414"
+        android:textColor="#FBF8F8"
         android:textSize="20sp"
 
         android:textStyle="bold"
